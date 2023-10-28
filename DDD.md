@@ -42,7 +42,7 @@ Para o sistema de controle de pedidos da lanchonete, a seguinte linguagem ubíqu
 
 **Gestão de Pagamentos** : Lidar com as operações de pagamento, incluindo métodos de pagamento e transações financeiras.
 
-**Gestão de Entrega** s: Gerenciar o processo de entrega de pedidos, incluindo informações de endereço e status de entrega.
+**Gestão de Entregas** : Gerenciar o processo de entrega de pedidos, incluindo informações de endereço e status de entrega.
 
 ## Subdomínios de Suporte
 

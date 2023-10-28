@@ -2,16 +2,15 @@
 
 1. Realização do pedido e pagamento
 
-![](RackMultipart20231027-1-geuuet_html_889897c2cb17f24.png)
+![Pedido e pagamento](https://github.com/hiagofss/fiap-tech-challenge-01/blob/ddd-docs/docs/Pedido%20e%20Pagamento_2023-10-28.png?raw=true)
 
 2. Preparação e entrega do pedido
 
-![](RackMultipart20231027-1-geuuet_html_ced0e27bc9d2eb7e.png)
+![Preparação e entrega](https://github.com/hiagofss/fiap-tech-challenge-01/blob/ddd-docs/docs/Prepara%C3%A7%C3%A3o%20e%20Entrega_2023-10-28.png?raw=true)
 
 # 2. Linguagem Ubíqua e Glossário da Linguagem
 
 ![Shape1](RackMultipart20231027-1-geuuet_html_3250f920c94fe518.gif)
-
 Para o sistema de controle de pedidos da lanchonete, a seguinte linguagem ubíqua será usada:
 
 **Pedido** : Um pedido feito por um cliente que inclui um ou mais produtos selecionados.

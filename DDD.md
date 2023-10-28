@@ -31,7 +31,7 @@ Para o sistema de controle de pedidos da lanchonete, a seguinte linguagem ubíqu
 ![Shape2](RackMultipart20231027-1-geuuet_html_3250f920c94fe518.gif)
 ## Domínio
 
-Lanchonete: Gerenciamento das operações de comercialização de alimentos e bebidas, como receber pedidos, preparar alimentos e entregar pedidos.
+**Lanchonete** : Gerenciamento das operações de comercialização de alimentos e bebidas, como receber pedidos, preparar alimentos e entregar pedidos.
 
 ## Subdomínios Principais
 

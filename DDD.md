@@ -2,11 +2,11 @@
 
 1. Realização do pedido e pagamento
 
-![Pedido e pagamento](https://github.com/hiagofss/fiap-tech-challenge-01/blob/ddd-docs/docs/Pedido%20e%20Pagamento_2023-10-28.png?raw=true)
+![](https://github.com/hiagofss/fiap-tech-challenge-01/blob/main/docs/Pedido%20e%20Pagamento_2023-10-28.png?raw=true)
 
 2. Preparação e entrega do pedido
 
-![Preparação e entrega](https://github.com/hiagofss/fiap-tech-challenge-01/blob/ddd-docs/docs/Prepara%C3%A7%C3%A3o%20e%20Entrega_2023-10-28.png?raw=true)
+![Preparação e entrega](https://github.com/hiagofss/fiap-tech-challenge-01/blob/main/docs/Prepara%C3%A7%C3%A3o%20e%20Entrega_2023-10-28.png?raw=true)
 
 # 2. Linguagem Ubíqua e Glossário da Linguagem
 
@@ -28,15 +28,16 @@ Para o sistema de controle de pedidos da lanchonete, a seguinte linguagem ubíqu
 **Entrega** : O processo de levar os itens pedidos pelo cliente até um local específico, de acordo com as informações de endereço fornecidas.
 
 # 3. Classificação do Domínio e Subdomínios
- ![Shape2](RackMultipart20231027-1-geuuet_html_3250f920c94fe518.gif)
+![Shape2](RackMultipart20231027-1-geuuet_html_3250f920c94fe518.gif)
+## Domínio
+
+Lanchonete: Gerenciamento das operações de comercialização de alimentos e bebidas, como receber pedidos, preparar alimentos e entregar pedidos.
 
 ## Subdomínios Principais
-
 
 **Gestão de Pedidos** : Lidar com a criação, modificação e acompanhamento de pedidos, incluindo a coordenação entre itens, clientes e pagamentos.
 
 ## Subdomínios Genéricos
-
 
 **Gestão de Clientes** : Tratar informações de clientes, como nome, endereço e histórico de pedidos.
 
@@ -46,12 +47,14 @@ Para o sistema de controle de pedidos da lanchonete, a seguinte linguagem ubíqu
 
 ## Subdomínios de Suporte
 
+**Gestão de Categorias** : Organizar produtos em categorias para facilitar a seleção e visualização.
 
-**Gestão de Categorias** : Organizar itens em categorias para facilitar a seleção e visualização.
+**Gestão de Produtos** : Selecionar e gerenciar produtos que serão comercializados pela lanchonete.
 
 # 4. Mapa de Contexto
-
 ![Shape3](RackMultipart20231027-1-geuuet_html_3250f920c94fe518.gif)
+
+![](https://github.com/hiagofss/fiap-tech-challenge-01/blob/main/docs/Event%20Storming-Context%20Map.drawio.png?raw=true)
 
 Como mencionado anteriormente, o sistema de controle de pedidos interage diretamente com os seguintes subdomínios:
 
@@ -86,14 +89,11 @@ Como parte do Event Storming, aqui estão alguns eventos relevantes que podem se
 **Produto Customizado** : Um evento que ocorre quando um produto adicionado a um pedido é customizado com as escolhas específicas do cliente.
 
 # 6. Processo de construção do Event Storming
-
 ![Shape5](RackMultipart20231027-1-geuuet_html_3250f920c94fe518.gif)
 
-#
-
-![](RackMultipart20231027-1-geuuet_html_ade4e45730c9f415.png)
+![](https://github.com/hiagofss/fiap-tech-challenge-01/blob/main/docs/Event%20Storming-Desenvolvimento.drawio.png?raw=true)
 
 # 7. Event Storming com Agregados
  ![Shape6](RackMultipart20231027-1-geuuet_html_3250f920c94fe518.gif)
 
-![](RackMultipart20231027-1-geuuet_html_14bea9bfffda5259.png)
+![](https://github.com/hiagofss/fiap-tech-challenge-01/blob/main/docs/Event%20Storming-Final.drawio.png?raw=true)

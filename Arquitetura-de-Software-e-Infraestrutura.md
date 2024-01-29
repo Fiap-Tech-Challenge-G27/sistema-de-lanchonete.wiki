@@ -1,4 +1,4 @@
-# 1. Arquitetura de Software e Infraestrutura
+# Arquitetura de Software e Infraestrutura
 
 Para a documentação visual do nosso Tech Challenge da fase 2 utilizamos a abordagem do C4 Model de forma customizada. O Modelo C4 é uma metodologia de documentação de arquitetura de software que descreve sistemas complexos de forma padronizada e faseada, através de quatro níveis de abstração: Contexto, Containers, Componentes e Código. Cada nível fornece uma visão mais detalhada do sistema, permitindo que diferentes stakeholders compreendam sua estrutura e funcionamento em diferentes granularidades:
 

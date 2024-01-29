@@ -5,7 +5,7 @@ Para a documentação visual do nosso Tech Challenge da fase 2 utilizamos a abor
 **Contexto**: Define o escopo do sistema, incluindo as principais interações com usuários, sistemas externos e outros stakeholders, estabelecendo uma visão geral de alto nível. \
 **Containers**: Detalha as aplicações de alto nível, serviços de dados e como eles se comunicam dentro do sistema, oferecendo uma visão da arquitetura em um nível intermediário. \
 **Componentes**: Descreve a organização e responsabilidades dos componentes dentro de cada container, mostrando a estrutura interna e as interdependências. \
-**Código**: Apresenta o nível mais detalhado, focando na implementação real dos componentes, incluindo classes, funções e padrões de design utilizados. \
+**Código**: Apresenta o nível mais detalhado, focando na implementação real dos componentes, incluindo classes, funções e padrões de design utilizados.
 
 ## 1. C1 | Camada de Contexto
 

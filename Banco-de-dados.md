@@ -30,7 +30,7 @@ Definindo os valores, podemos passar para o próximo passo em avaliar qual instr
 - Tornar todos os nodos indisponíveis se for percebida a indisponibilidade de um deles
 - Ter sistema de transação
 
-Dado os requisitos, percebemos que não faz sentido abordar se adotaremos SQL e NoSQL diretamente, pois apesar de ter tendência dos bancos SQL seguirem aqueles princípios e os bancos de dados de dados NoSQL não, existem exceções e precisamos dos princípios diretamente. Entretanto, a nossa análise não vai evitar essa abordagem, apenas não iremos fazê-la diretamente: vamos listar um conjunto de bancos de dados, dos dois tipos, e eliminar eles com base nos requisitos listados.
+Dado os requisitos, percebemos que não faz sentido abordar se adotaremos SQL e NoSQL diretamente, pois apesar de ter tendência dos bancos SQL seguirem esses princípios e os bancos de dados de dados NoSQL não, existem exceções e precisamos dos princípios diretamente. Entretanto, a nossa análise não vai evitar essa abordagem, apenas não iremos fazê-la diretamente: vamos listar um conjunto de bancos de dados, dos dois tipos, e eliminar eles com base nos requisitos listados.
 
 Dentre o horizonte de possibilidade, pensamos nessas ferramentas:
 

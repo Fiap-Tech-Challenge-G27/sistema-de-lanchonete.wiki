@@ -1,6 +1,6 @@
 # Modelagem do banco de dados
 
-
+![Modelagem do banco de dados](https://github.com/Fiap-Tech-Challenge-G27/fiap-tech-challenge-g27/blob/main/docs/Modelagem%20do%20Banco%20de%20Dados.jpeg?raw=true)
 
 # Justificativa da escolha de banco de dados
 

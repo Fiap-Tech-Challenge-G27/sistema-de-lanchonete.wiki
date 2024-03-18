@@ -1,3 +1,7 @@
+# Modelagem do banco de dados
+
+
+
 # Justificativa da escolha de banco de dados
 
 O processo de escolha de banco de dados passa primeiro avaliar o que é importante para o sistema, e para esta análise preferimos comparar um conjunto típico de valores de sistemas de gerenciamento de banco de dados: consistência, disponibilidade e escalabilidade. Entretanto, pelos requisitos do Tech Challenge, a escalabilidade é imposta, cabendo a nós avaliar apenas entre disponibilidade e consistência. Dessa forma, a análise se tornará muito mais facilitada se inverter os sinais e avaliar qual tem menor valor: a indisponibilidade ou a inconsistência. Para isso vamos pensar em cenários típicos desses casos:

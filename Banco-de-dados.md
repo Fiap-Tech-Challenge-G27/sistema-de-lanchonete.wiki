@@ -11,8 +11,9 @@ O processo de escolha de banco de dados passa primeiro avaliar o que é importan
   - O pagamento foi processado, mas foi na lista da cozinha para preparar o pedido
   - Apenas alguns produtos que foram pedidos serem adicionados ao pedido
   - O pedido foi finalizado pelo cozinheiro, mas o garçom nunca foi alertado sobre isso.
+- Se acontecer alguma falha de conexão entre as máquinas que rodam o banco de dados, se ela priorizar a disponibilidade, elas vão começar a operar de maneira independente e os pedidos que foram registrados em uma não será replicado na outra, de forma que isso tem grandes possibilidades do pedido ser salvado em uma máquina e o backend tentar recuperar ele em outra máquina, causando um erro.
 
-Se acontecer alguma falha de conexão entre as máquinas que rodam o banco de dados, se ela priorizar a disponibilidade, elas vão começar a operar de maneira independente e os pedidos que foram registrados em uma não será replicado na outra, de forma que isso tem grandes possibilidades do pedido ser salvado em uma máquina e o backend tentar recuperar ele em outra máquina, causando um erro. Avaliando esses casos, percebemos que os erros relacionados à indisponibilidade normalmente são totais e facilmente rastreáveis, e os erros relacionados à inconsistência são parciais e dificilmente rastreáveis.
+Avaliando esses casos, percebemos que os erros relacionados à indisponibilidade normalmente são totais e facilmente rastreáveis, e os erros relacionados à inconsistência são parciais e dificilmente rastreáveis.
 
 Dessa maneira, podemos deduzir as consequências dos dois caminhos:
 

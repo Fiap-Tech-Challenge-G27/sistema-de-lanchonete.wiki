@@ -22,7 +22,7 @@ Dessa maneira, podemos deduzir as consequências dos dois caminhos:
 
 Dessa forma, escolhemos priorizar a consistência.
 
-Aprofundando na parte da consistência, apesar de precisarmos de atomicidade, não precisamos de um sistema de isolamento, pois os requisitos simplesmente abrem possibilidade de necessidade de dois serviços alterar o mesmo dado ao mesmo tempo, já que cada cliente vai ser tratado por vez em cada máquina. Acreditamos que podemos usar o level read uncommitted sem prejuízo da consistência dos dados, apesar da necessidade de testes. Adicionalmente, a não necessidade de isolamento implica que a escolha de seu nível muito provavelmente trará mudanças significativas de performance, de forma que não vale a pena mudá-la de início.
+Aprofundando na parte da consistência, apesar de precisarmos de atomicidade, não precisamos de um sistema de isolamento, pois os requisitos simplesmente não abrem possibilidade de necessidade de dois serviços alterar o mesmo dado ao mesmo tempo, já que cada cliente vai ser tratado por vez em cada máquina. Acreditamos que podemos usar o nível _read uncommitted_ sem prejuízo da consistência dos dados, apesar da necessidade de testes. Adicionalmente, a não necessidade de isolamento implica que a escolha de seu nível muito provavelmente trará mudanças significativas de performance, de forma que não vale a pena mudá-la de início.
 
 Definindo os valores, podemos passar para o próximo passo em avaliar qual instrumento se mais se alinha com eles. Basicamente a ferramenta escolhida precisa ter:
 
